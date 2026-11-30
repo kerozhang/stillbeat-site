@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技术支持 · Support — 汐律 Stillbeat</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f6f8;
+      --surface: #ffffff;
+      --ink: #111827;
+      --ink-secondary: #4b5563;
+      --brand: #4f6bed;
+      --border: rgba(17, 24, 39, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0a0c10;
+        --surface: #14171f;
+        --ink: #f3f4f6;
+        --ink-secondary: #9ca3af;
+        --border: rgba(255, 255, 255, 0.09);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 26px;
+    }
+    .nav { margin-bottom: 18px; font-size: 14px; }
+    .nav a { color: var(--brand); text-decoration: none; }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    h2 { font-size: 17px; margin: 22px 0 8px; }
+    p, li { font-size: 15px; color: var(--ink-secondary); }
+    .faq {
+      padding: 16px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .faq h3 { font-size: 15.5px; margin: 0 0 6px; color: var(--ink); }
+    .faq p { margin: 0; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="nav"><a href="./index.html">← 返回首页</a> · <a href="./privacy.html">隐私政策</a></div>
+
+    <h1>技术支持 · Support</h1>
+    <p>欢迎使用 <strong>汐律 · Stillbeat</strong>。以下是常见使用问题与故障排查指南：</p>
+
+    <h2>常见问题（FAQ）</h2>
+
+    <div class="faq">
+      <h3>1. 为什么打开后没有显示实时压力评分？</h3>
+      <p>请确认已在 iPhone「设置 → 健康 → 数据访问权限与设备 → 汐律」中允许读取 HRV、心率、睡眠与出生日期，并确保你佩戴的 Apple Watch 已向 Apple「健康」写入至少一条 HRV 记录。如需要立刻触发一次新采样，可在 Apple Watch 打开系统自带「正念 → 呼吸」完成 1 分钟呼吸引导。</p>
+    </div>
+
+    <div class="faq">
+      <h3>2. 为什么 Apple Watch 端点击同步没有立刻更新？</h3>
+      <p>WatchConnectivity 实时传输需要 iPhone 处于解锁或后台活跃状态且蓝牙保持连接。在 iPhone 打开「汐律」并刷新「今日」页面，或点击手表端「同步」按钮即可获取最新读数。</p>
+    </div>
+
+    <div class="faq">
+      <h3>3. 如何理解「无定义」读数？</h3>
+      <p>当佩戴表带过松或手腕剧烈运动导致光学传感器产生异常跳动间期时，应用会将极高异常采样自动标为「无定义」并排除出个人基线统计，避免拉偏你的长期基线。</p>
+    </div>
+
+    <div class="faq">
+      <h3>4. 支持导出我的历史数据吗？</h3>
+      <p>支持。前往 iPhone 应用内「设置 → 导出健康数据 (CSV)」即可将本地分析记录导出保存。</p>
+    </div>
+
+    <hr style="border: none; border-top: 1px solid var(--border); margin: 26px 0;" />
+
+    <h2>Contact &amp; Support</h2>
+    <p>For bug reports, feedback, or Apple Health sync questions, please email: <a href="mailto:kerozhang@126.com">kerozhang@126.com</a>.</p>
+    <p><em>Disclaimer: Stillbeat is designed for everyday wellness &amp; lifestyle awareness only and is not a medical device.</em></p>
+  </main>
+</body>
+</html>
