@@ -82,7 +82,7 @@
 
     <h2>2. 数据如何存储、同步与使用</h2>
     <ul>
-      <li><strong>纯设备端处理：</strong>所有生理指标分析、压力评估与睡眠评分均在你的 iPhone 本地实时完成，无任何后台服务器或网络数据上传。</li>
+      <li><strong>纯设备端处理：</strong>所有生理指标分析、压力评估与睡眠评分均在你的 iPhone 与 Apple Watch 本地实时完成，无任何后台服务器或网络数据上传。</li>
       <li><strong>桌面小组件、Apple Watch 与表盘组件：</strong>当日压力读数、基线参数、最近睡眠摘要及 7 天趋势摘要仅通过苹果系统提供的本地机制（App Group / WatchConnectivity）在你的主屏幕/锁屏小组件、配对 Apple Watch 及手表表盘小组件之间同步。</li>
       <li><strong>本地通知权限（可选）：</strong>如你主动开启「高压预警」或「每日晚间复盘」，本应用仅调用系统本地通知（<code>UNUserNotificationCenter</code>）并在本地保存你的阈值与提醒时刻，不接入远程推送服务器，也不收集设备推送标识（Device Token）。</li>
       <li><strong>主观感受备注与导出：</strong>你在应用内添加的心情标签、备注与偏好设置仅存于本设备；你可随时使用「导出健康数据 (CSV)」或「清空本地感受记录」。</li>
@@ -120,7 +120,7 @@
 
     <h2>2. Storage, Local Sync, Notifications &amp; Deletion</h2>
     <ul>
-      <li><strong>On-Device Processing Only:</strong> All physiological calculations, stress scores, and sleep estimates run strictly on your iPhone with zero remote uploads.</li>
+      <li><strong>On-Device Processing Only:</strong> All physiological calculations, stress scores, and sleep estimates run strictly locally on your iPhone and Apple Watch with zero remote uploads.</li>
       <li><strong>Widgets, Apple Watch &amp; Watch Face Complications:</strong> Today’s readings, baseline parameters, latest sleep summary, and 7-day trend snapshots are synced strictly locally via Apple’s system frameworks (App Group and WatchConnectivity) to your Home Screen/Lock Screen widgets, paired Apple Watch app, and watch face complications.</li>
       <li><strong>Optional Local Notifications:</strong> If you enable High Stress Alerts or Daily Evening Review reminders, Stillbeat uses on-device local notifications (<code>UNUserNotificationCenter</code>) only—never remote push servers or device push tokens.</li>
       <li><strong>User Notes, Export &amp; Retention:</strong> Feeling tags, notes, and app preferences stay solely on your device. You may export CSV records or clear local feeling notes anytime inside the app. Uninstalling Stillbeat permanently removes all app-stored local caches, preferences, and App Group snapshots without affecting your original data in Apple Health.</li>
