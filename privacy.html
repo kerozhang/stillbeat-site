@@ -65,7 +65,7 @@
     <div class="nav"><a href="./index.html">← 返回首页</a> · <a href="./support.html">技术支持</a></div>
 
     <h1>汐律 · Stillbeat 隐私政策</h1>
-    <div class="meta">生效日期 / Effective Date: 2026-11-30</div>
+    <div class="meta">生效日期 / Effective Date: 2026-12-01</div>
 
     <div class="notice">
       <strong>核心承诺：</strong>「汐律 · Stillbeat」是一款 100% 纯本地运行的应用。我们不设服务器、不要求注册账号，也绝不收集、上传、出售或向任何第三方共享你的个人健康数据。
@@ -76,22 +76,25 @@
     <ul>
       <li><strong>心率变异性（HRV）与逐跳心跳间期（Heartbeat Series）</strong>：用于计算 RMSSD/SDNN 及个人长期对数基线。</li>
       <li><strong>心率与静息心率</strong>：用于配对采样上下文并校准压力状态评分。</li>
-      <li><strong>睡眠分析（Sleep Analysis）</strong>：用于统计睡眠时长、入睡时间与深睡 / 核心 / 快速眼动等阶段分布。</li>
+      <li><strong>睡眠分析（Sleep Analysis）</strong>：用于统计睡眠时长、入睡时间一致性、夜间清醒与睡眠分期结构。</li>
       <li><strong>出生日期（Date of Birth）</strong>：仅用于换算年龄段，匹配公开的年龄睡眠推荐区间（NSF / AASM 共识）。</li>
     </ul>
 
-    <h2>2. 数据如何存储与使用</h2>
+    <h2>2. 数据如何存储、同步与使用</h2>
     <ul>
-      <li><strong>纯设备端处理：</strong>所有生理指标分析与压力评估均在你的 iPhone 本地内存中实时完成。</li>
-      <li><strong>桌面小组件与配对 Apple Watch：</strong>最近一次有效状态快照仅通过苹果系统提供的本地机制（App Group / WatchConnectivity）在你自己的主屏幕小组件与配对 Apple Watch 间同步。</li>
-      <li><strong>用户自定义数据：</strong>你在应用内记录的主观感受标签、阈值设置仅保存在设备本地；你可随时使用内置「导出 CSV」或「清空本地感受记录」功能。</li>
+      <li><strong>纯设备端处理：</strong>所有生理指标分析、压力评估与睡眠评分均在你的 iPhone 本地实时完成，无任何后台服务器或网络数据上传。</li>
+      <li><strong>桌面小组件、Apple Watch 与表盘组件：</strong>当日压力读数、基线参数、最近睡眠摘要及 7 天趋势摘要仅通过苹果系统提供的本地机制（App Group / WatchConnectivity）在你的主屏幕/锁屏小组件、配对 Apple Watch 及手表表盘小组件之间同步。</li>
+      <li><strong>本地通知权限（可选）：</strong>如你主动开启「高压预警」或「每日晚间复盘」，本应用仅调用系统本地通知（<code>UNUserNotificationCenter</code>）并在本地保存你的阈值与提醒时刻，不接入远程推送服务器，也不收集设备推送标识（Device Token）。</li>
+      <li><strong>主观感受备注与导出：</strong>你在应用内添加的心情标签、备注与偏好设置仅存于本设备；你可随时使用「导出健康数据 (CSV)」或「清空本地感受记录」。</li>
+      <li><strong>数据留存与彻底删除：</strong>所有缓存快照、设置及本地备注均随应用存于设备本地，<strong>卸载「汐律」应用即可彻底清除本应用保存的全部本地数据与 App Group 缓存</strong>（不会影响你保留在 Apple「健康」中的原始健康记录）。</li>
       <li><strong>零第三方传输：</strong>我们不使用任何第三方分析统计 SDK、广告 SDK，也不会将数据用于 AI 模型训练、广告推送或转交数据经纪商。</li>
     </ul>
 
-    <h2>3. 权限管理与非医疗声明</h2>
+    <h2>3. 权限管理、未成年人保护与非医疗声明</h2>
     <ul>
-      <li>你可随时前往 iPhone「设置 → 健康 → 数据访问权限与设备 → 汐律」修改或完全撤销任意健康数据读取权限。</li>
-      <li>本应用仅用于日常身心恢复观察与生活方式参考，不属于医疗器械，也不用于疾病筛查、诊断、治疗或预防。</li>
+      <li><strong>随时管理或撤销权限：</strong>你可随时前往 iPhone「设置 → 健康 → 数据访问权限与设备 → 汐律」修改或撤销任意健康数据读取权限，或在「设置 → 通知 → 汐律」关闭通知。</li>
+      <li><strong>未成年人隐私：</strong>本应用适用于 4+ 分级，不以任何形式收集任何用户（包括未满 13/14 周岁的儿童或未成年人）的个人数据。</li>
+      <li><strong>非医疗器械声明：</strong>本应用及其压力指数、睡眠评分仅用于日常身心恢复观察与生活方式参考，不属于医疗器械，也不用于疾病筛查、诊断、治疗或临床睡眠监测替代。</li>
     </ul>
 
     <h2>4. 联系我们</h2>
@@ -100,26 +103,38 @@
     <hr />
 
     <h1>Privacy Policy (English)</h1>
-    <p><strong>Core Principle:</strong> Stillbeat (汐律) processes all wellness metrics 100% locally on your device. The app requires no account sign-in and never collects, uploads, sells, or shares your personal or Apple Health data with any server or third party.</p>
+    <div class="meta">Effective Date: 2026-12-01</div>
+
+    <div class="notice">
+      <strong>Core Commitment:</strong> Stillbeat (汐律) processes all wellness metrics 100% locally on your device. The app requires no account sign-in, runs no backend servers, and never collects, uploads, sells, or shares your personal or Apple Health data with any third party.
+    </div>
 
     <h2>1. Apple Health (HealthKit) Data Accessed</h2>
     <p>Only after you grant explicit permission, Stillbeat accesses the following Apple Health data in <strong>read-only</strong> mode:</p>
     <ul>
-      <li><strong>Heart Rate Variability (HRV) &amp; Heartbeat Series:</strong> Used locally to compute RMSSD/SDNN and your personal baseline.</li>
+      <li><strong>Heart Rate Variability (HRV) &amp; Heartbeat Series:</strong> Used locally to compute RMSSD/SDNN and your personal logarithmic baseline.</li>
       <li><strong>Heart Rate &amp; Resting Heart Rate:</strong> Used locally to contextualize stress estimates.</li>
-      <li><strong>Sleep Analysis:</strong> Used locally to summarize sleep duration, timing, and sleep stages.</li>
-      <li><strong>Date of Birth:</strong> Used locally only to apply age-appropriate sleep duration reference ranges (NSF / AASM guidelines).</li>
+      <li><strong>Sleep Analysis:</strong> Used locally to summarize sleep duration, bedtime consistency, nighttime awakenings, and sleep stages.</li>
+      <li><strong>Date of Birth:</strong> Used locally only to apply age-appropriate sleep duration reference ranges (NSF / AASM consensus guidelines).</li>
     </ul>
 
-    <h2>2. Storage, Sync &amp; Zero Data Collection</h2>
+    <h2>2. Storage, Local Sync, Notifications &amp; Deletion</h2>
     <ul>
-      <li>All calculations run strictly on your iPhone. No health data is ever sent to remote servers, analytics services, ad networks, data brokers, or AI training pipelines.</li>
-      <li>The latest stress summary may be shared locally with your Home Screen widgets and your paired Apple Watch via Apple's system frameworks.</li>
-      <li>You may modify or revoke HealthKit permissions anytime in Apple Health settings, and delete local notes inside the app.</li>
-      <li><strong>Wellness Disclaimer:</strong> Stillbeat is intended for general wellness and lifestyle tracking only and is not a medical device.</li>
+      <li><strong>On-Device Processing Only:</strong> All physiological calculations, stress scores, and sleep estimates run strictly on your iPhone with zero remote uploads.</li>
+      <li><strong>Widgets, Apple Watch &amp; Watch Face Complications:</strong> Today’s readings, baseline parameters, latest sleep summary, and 7-day trend snapshots are synced strictly locally via Apple’s system frameworks (App Group and WatchConnectivity) to your Home Screen/Lock Screen widgets, paired Apple Watch app, and watch face complications.</li>
+      <li><strong>Optional Local Notifications:</strong> If you enable High Stress Alerts or Daily Evening Review reminders, Stillbeat uses on-device local notifications (<code>UNUserNotificationCenter</code>) only—never remote push servers or device push tokens.</li>
+      <li><strong>User Notes, Export &amp; Retention:</strong> Feeling tags, notes, and app preferences stay solely on your device. You may export CSV records or clear local feeling notes anytime inside the app. Uninstalling Stillbeat permanently removes all app-stored local caches, preferences, and App Group snapshots without affecting your original data in Apple Health.</li>
+      <li><strong>Zero Third-Party Sharing:</strong> Stillbeat contains no third-party analytics or advertising SDKs, and never sends data to data brokers or AI training pipelines.</li>
     </ul>
 
-    <h2>3. Contact</h2>
+    <h2>3. Permissions, Children’s Privacy &amp; Wellness Disclaimer</h2>
+    <ul>
+      <li><strong>Manage Permissions Anytime:</strong> You may modify or revoke HealthKit permissions anytime in iPhone Settings → Health → Data Access &amp; Devices → Stillbeat, and manage notifications in Settings → Notifications → Stillbeat.</li>
+      <li><strong>Children’s Privacy:</strong> Stillbeat does not collect personal data from any user, including children under the age of 13 or 14.</li>
+      <li><strong>Not a Medical Device:</strong> Stillbeat and its stress/sleep scores are intended for general wellness and lifestyle awareness only and cannot diagnose, treat, cure, or prevent any medical condition.</li>
+    </ul>
+
+    <h2>4. Contact</h2>
     <p>If you have any questions about this Privacy Policy, contact us at: <a href="mailto:kerozhang@126.com">kerozhang@126.com</a>.</p>
   </main>
 </body>
