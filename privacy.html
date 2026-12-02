@@ -76,8 +76,9 @@
     <ul>
       <li><strong>心率变异性（HRV）与逐跳心跳间期（Heartbeat Series）</strong>：用于计算 RMSSD/SDNN 及个人长期对数基线。</li>
       <li><strong>心率与静息心率</strong>：用于配对采样上下文并校准压力状态评分。</li>
-      <li><strong>睡眠分析（Sleep Analysis）</strong>：用于统计睡眠时长、入睡时间一致性、夜间清醒与睡眠分期结构。</li>
-      <li><strong>出生日期（Date of Birth）</strong>：仅用于换算年龄段，匹配公开的年龄睡眠推荐区间（NSF / AASM 共识）。</li>
+      <li><strong>睡眠分析（Sleep Analysis）：</strong>用于统计睡眠时长、入睡时间一致性、夜间清醒与睡眠分期结构。</li>
+      <li><strong>体能训练记录（Workouts）：</strong>用于识别训练结束后 2 小时内的运动后恢复期，避免将正常训练后活跃误判为日常心理高压。</li>
+      <li><strong>出生日期（Date of Birth）：</strong>仅用于换算年龄段，匹配公开的年龄睡眠推荐区间（NSF / AASM 共识）。</li>
     </ul>
 
     <h2>2. 数据如何存储、同步与使用</h2>
@@ -115,6 +116,7 @@
       <li><strong>Heart Rate Variability (HRV) &amp; Heartbeat Series:</strong> Used locally to compute RMSSD/SDNN and your personal logarithmic baseline.</li>
       <li><strong>Heart Rate &amp; Resting Heart Rate:</strong> Used locally to contextualize stress estimates.</li>
       <li><strong>Sleep Analysis:</strong> Used locally to summarize sleep duration, bedtime consistency, nighttime awakenings, and sleep stages.</li>
+      <li><strong>Workouts:</strong> Read-only access used locally to identify post-workout recovery windows (within 2 hours after exercise) so normal post-exercise sympathetic activity is clearly annotated.</li>
       <li><strong>Date of Birth:</strong> Used locally only to apply age-appropriate sleep duration reference ranges (NSF / AASM consensus guidelines).</li>
     </ul>
 
